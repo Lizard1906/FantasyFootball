@@ -2170,7 +2170,9 @@
                     533,
                     587,
                     673,
-                    727
+                    727,
+                    788,
+                    844
                 ]
             },
             {
@@ -2187,7 +2189,9 @@
                     486,
                     549,
                     598,
-                    661
+                    661,
+                    725,
+                    783
                 ]
             }
         ],
@@ -2208,19 +2212,19 @@
                     "Benfica",
                     "Sporting",
                     "Santa Clara",
-                    "Arouca",
-                    "Académico",
                     "Gil Vicente",
                     "Braga",
-                    "Moreirense",
-                    "Famalicão",
+                    "Arouca",
+                    "Académico",
                     "FC Alverca",
+                    "Famalicão",
+                    "Moreirense",
                     "Estrela",
                     "Nacional",
                     "Vitória SC",
-                    "Marítimo",
                     "Casa Pia",
                     "Rio Ave",
+                    "Marítimo",
                     "Estoril"
                 ]
             },
@@ -2274,7 +2278,7 @@
         "source": {
             "name": "SAPO Desporto",
             "url": "https://sapo.pt/desporto/sapo-score?tab=liga-portugal%2C1550%2F70785%2Fstandings%2Fleague",
-            "update": "2026-11-09 22:29:09.756009"
+            "update": "2026-12-10 21:56:51.220943"
         },
         "finished": false
     },
