@@ -2324,7 +2324,11 @@
                     438,
                     482,
                     527,
-                    589
+                    589,
+                    630,
+                    681,
+                    726,
+                    757
                 ]
             },
             {
@@ -2340,7 +2344,11 @@
                     483,
                     514,
                     575,
-                    617
+                    617,
+                    658,
+                    717,
+                    747,
+                    793
                 ]
             }
         ],
@@ -2358,24 +2366,24 @@
                 "player": 0,
                 "predict": [
                     "Arsenal",
-                    "Brighton & Hove Albion",
                     "Manchester City",
                     "Liverpool",
-                    "Chelsea",
-                    "Everton",
-                    "AFC Bournemouth",
-                    "Brentford",
+                    "Brighton & Hove Albion",
                     "Leeds United",
-                    "Aston Villa",
-                    "Tottenham Hotspur",
-                    "Newcastle United",
+                    "Brentford",
+                    "Chelsea",
+                    "AFC Bournemouth",
                     "Hull City",
-                    "Ipswich Town",
-                    "Fulham",
-                    "Nottingham Forest",
+                    "Tottenham Hotspur",
+                    "Aston Villa",
+                    "Newcastle United",
+                    "Everton",
                     "Coventry City",
-                    "Manchester United",
+                    "Nottingham Forest",
+                    "Fulham",
+                    "Ipswich Town",
                     "Sunderland",
+                    "Manchester United",
                     "Crystal Palace"
                 ]
             },
@@ -2433,7 +2441,7 @@
         "source": {
             "name": "SAPO Desporto",
             "url": "https://sapo.pt/desporto/sapo-score?tab=premier-league%2C1528%2F70582%2Fstandings%2Fleague",
-            "update": "2026-11-09 22:32:09.593673"
+            "update": "2026-12-10 21:58:29.773349"
         },
         "finished": false
     },
@@ -2458,7 +2466,11 @@
                     389,
                     479,
                     516,
-                    550
+                    550,
+                    583,
+                    651,
+                    687,
+                    727
                 ]
             },
             {
@@ -2474,7 +2486,11 @@
                     414,
                     503,
                     525,
-                    548
+                    548,
+                    567,
+                    621,
+                    660,
+                    685
                 ]
             }
         ],
