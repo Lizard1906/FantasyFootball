@@ -2553,7 +2553,9 @@
                     97,
                     179,
                     260,
-                    327
+                    327,
+                    407,
+                    481
                 ]
             },
             {
@@ -2563,7 +2565,9 @@
                     104,
                     160,
                     228,
-                    323
+                    323,
+                    393,
+                    462
                 ]
             }
         ],
@@ -2584,7 +2588,9 @@
                     97,
                     131,
                     171,
-                    226
+                    226,
+                    286,
+                    339
                 ]
             },
             {
@@ -2594,7 +2600,9 @@
                     91,
                     134,
                     170,
-                    215
+                    215,
+                    251,
+                    287
                 ]
             }
         ],
@@ -2632,41 +2640,41 @@
             {
                 "player": 0,
                 "predict": [
-                    "PSG",
                     "Real Madrid",
-                    "Arsenal",
-                    "Como",
                     "Barcelona",
-                    "Aston Villa",
-                    "Manchester City",
-                    "Liverpool",
-                    "Club Brugge",
-                    "Sporting",
+                    "PSG",
+                    "Como",
                     "Real Betis",
                     "Borussia Dortmund",
-                    "Bayern München",
-                    "Stuttgart",
-                    "Internazionale",
-                    "LASK",
-                    "Manchester United",
+                    "Liverpool",
+                    "Sporting",
+                    "Arsenal",
+                    "Aston Villa",
+                    "Manchester City",
                     "Galatasaray",
-                    "Fenerbahçe",
-                    "Roma",
-                    "Shakhtar Donetsk",
-                    "Viking",
-                    "Atlético Madrid",
-                    "PSV",
-                    "Bodø / Glimt",
+                    "Internazionale",
                     "Porto",
-                    "Napoli",
+                    "Club Brugge",
                     "Villarreal",
-                    "AEK Atenas",
+                    "Fenerbahçe",
+                    "Bayern München",
+                    "Atlético Madrid",
+                    "Manchester United",
+                    "Shakhtar Donetsk",
+                    "LASK",
+                    "Stuttgart",
+                    "Viking",
+                    "Napoli",
                     "Leipzig",
-                    "Sabah",
-                    "Feyenoord",
-                    "Lens",
-                    "Slavia",
                     "Lille",
+                    "Bodø / Glimt",
+                    "Roma",
+                    "Lens",
+                    "PSV",
+                    "Slavia",
+                    "AEK Atenas",
+                    "Feyenoord",
+                    "Sabah",
                     "Slovan Bratislava"
                 ]
             },
@@ -2756,7 +2764,7 @@
         "source": {
             "name": "SAPO Desporto",
             "url": "https://sapo.pt/desporto/sapo-score?tab=champions-league%2C1658%2F70821%2Fstandings%2Fleague",
-            "update": "2026-11-05 21:04:00.200954"
+            "update": "2026-12-10 22:06:42.848863"
         },
         "finished": false
     }
