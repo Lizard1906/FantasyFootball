@@ -2330,7 +2330,8 @@
                     630,
                     681,
                     726,
-                    757
+                    757,
+                    844
                 ]
             },
             {
@@ -2350,7 +2351,8 @@
                     658,
                     717,
                     747,
-                    793
+                    793,
+                    851
                 ]
             }
         ],
@@ -2369,22 +2371,22 @@
                 "predict": [
                     "Arsenal",
                     "Manchester City",
-                    "Liverpool",
                     "Brighton & Hove Albion",
-                    "Leeds United",
+                    "Liverpool",
                     "Brentford",
-                    "Chelsea",
-                    "AFC Bournemouth",
                     "Hull City",
-                    "Tottenham Hotspur",
+                    "Leeds United",
+                    "Chelsea",
                     "Aston Villa",
                     "Newcastle United",
+                    "AFC Bournemouth",
+                    "Tottenham Hotspur",
                     "Everton",
-                    "Coventry City",
                     "Nottingham Forest",
+                    "Coventry City",
                     "Fulham",
-                    "Ipswich Town",
                     "Sunderland",
+                    "Ipswich Town",
                     "Manchester United",
                     "Crystal Palace"
                 ]
@@ -2443,7 +2445,7 @@
         "source": {
             "name": "SAPO Desporto",
             "url": "https://sapo.pt/desporto/sapo-score?tab=premier-league%2C1528%2F70582%2Fstandings%2Fleague",
-            "update": "2026-12-10 21:58:29.773349"
+            "update": "2026-12-17 22:57:06.600784"
         },
         "finished": false
     },
@@ -2472,7 +2474,8 @@
                     583,
                     651,
                     687,
-                    727
+                    727,
+                    801
                 ]
             },
             {
@@ -2492,7 +2495,8 @@
                     567,
                     621,
                     660,
-                    685
+                    685,
+                    745
                 ]
             }
         ],
